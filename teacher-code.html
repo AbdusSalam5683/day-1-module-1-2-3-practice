@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All HTML & CSS Practice in One File</title>
+
+    <!-- ইন্টারনাল সিএসএস: মডিউল ২ এর অংশ -->
+    <style>
+        /* ---------- বেসিক রিসেট ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f7fc;
+            padding: 30px;
+            color: #222;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        h1, h2, h3 {
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        hr {
+            margin: 30px 0;
+            border: 1px dashed #3498db;
+        }
+
+        /* ---------- সিলেক্টর ও বক্স মডেল (মডিউল ২.৩-২.৬) ---------- */
+        #unique-heading {
+            color: #2c3e50;
+            background: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #e74c3c;
+        }
+        .highlight {
+            background-color: #f1c40f;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .box-demo {
+            border: 3px solid #3498db;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            background: #ecf0f1;
+        }
+        .box-model-demo {
+            width: 250px;
+            height: 120px;
+            padding: 20px;
+            border: 5px solid #e74c3c;
+            margin: 20px auto;
+            background: #f9e79f;
+            text-align: center;
+            line-height: 70px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* ---------- ডিসপ্লে (মডিউল ২.৭) ---------- */
+        .inline-demo {
+            display: inline;
+            background: #d5f5e3;
+            padding: 8px;
+        }
+        .inline-block-demo {
+            display: inline-block;
+            width: 120px;
+            height: 60px;
+            background: #d6eaf8;
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+        }
+        .block-demo {
+            display: block;
+            background: #fadbd8;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        /* ---------- ব্যাকগ্রাউন্ড (মডিউল ২.৮) ---------- */
+        .bg-demo {
+            background-color: #2ecc71;
+            background-image: url('https://www.w3schools.com/css/img_tree.png');
+            background-repeat: no-repeat;
+            background-position: right center;
+            background-size: 100px;
+            padding: 40px;
+            color: white;
+            border-radius: 10px;
+            min-height: 150px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ======================================== -->
+    <!-- মডিউল ১: HTML বেসিক                       -->
+    <!-- ======================================== -->
+
+    <h1>🌐 Module 1: HTML Basics</h1>
+
+    <!-- ১.২: টেক্সট ফরম্যাটিং -->
+    <section>
+        <h2>📝 Text Formatting</h2>
+        <p><b>Bold (b)</b>, <i>Italic (i)</i>, <strong>Strong (strong)</strong>, <em>Emphasis (em)</em>, <small>Small (small)</small></p>
+    </section>
+
+    <!-- ১.৩: হেডিং ও ইনলাইন/ব্লক -->
+    <section>
+        <h2>📐 Headings & Inline/Block</h2>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <h4>Heading 4</h4>
+        <h5>Heading 5</h5>
+        <h6>Heading 6</h6>
+        <div style="background:#eaf2f8; padding:10px; margin:10px 0;"><strong>Block (div)</strong> – Takes full width</div>
+        <span style="background:#fdebd0; padding:5px;">Inline (span) 1</span>
+        <span style="background:#fdebd0; padding:5px;">Inline (span) 2</span>
+    </section>
+
+    <!-- ১.৪: লিস্ট -->
+    <section>
+        <h2>📋 Lists</h2>
+        <h3>Ordered List (ol)</h3>
+        <ol><li>Item 1</li><li>Item 2</li><li>Item 3</li></ol>
+        <h3>Unordered List (ul)</h3>
+        <ul><li>Item A</li><li>Item B</li><li>Item C</li></ul>
+        <button style="background:#3498db; color:white; padding:8px 16px; border:none; border-radius:5px;">Click Me</button>
+        <br><span>Line Break: <br> New line here</span>
+    </section>
+
+    <!-- ১.৫: লিংক -->
+    <section>
+        <h2>🔗 Links</h2>
+        <a href="https://www.programming-hero.com" target="_blank">Programming Hero (New Tab)</a><br>
+        <a href="#unique-heading">Go to a specific section of this page</a>
+    </section>
+
+    <!-- ১.৬: ইমেজ -->
+    <section>
+        <h2>🖼️ Images</h2>
+        <img src="https://www.programming-hero.com/img/logo.png" alt="Programming Hero Logo" width="100">
+        <p><small>Local image: &lt;img src="images/hablu.JPG"&gt; (from folder)</small></p>
+    </section>
+
+    <!-- ১.৭: ফর্ম -->
+    <section>
+        <h2>📝 Form</h2>
+        <form>
+            <label>Email: <input type="email" placeholder="example@mail.com"></label><br><br>
+            <label>Password: <input type="password"></label><br><br>
+            <select>
+                <option>User</option><option>Admin</option>
+            </select><br><br>
+            <textarea rows="3" placeholder="Your comment"></textarea><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- ১.৮: স্ট্রাকচার -->
+    <section>
+        <h2>🏗️ HTML Structure</h2>
+        <p><code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code> (meta, title), <code>&lt;body&gt;</code></p>
+    </section>
+
+    <hr>
+
+    <!-- ======================================== -->
+    <!-- মডিউল ২: CSS বেসিক                       -->
+    <!-- ======================================== -->
+
+    <h1>🎨 Module 2: CSS Basics</h1>
+
+    <!-- ২.১: সিএসএস টাইপ -->
+    <section>
+        <h2>🎯 CSS Types</h2>
+        <p style="color:#e74c3c;">✅ Inline CSS (using style attribute)</p>
+        <p>✅ Internal CSS (in &lt;head&gt; of this page)</p>
+        <p>✅ External CSS (separate .css file)</p>
+    </section>
+
+    <!-- ২.২: টেক্সট স্টাইল -->
+    <section>
+        <h2>📝 Text Styling</h2>
+        <p style="color:#8e44ad; font-size:20px; text-align:center;">Color, Font-size, Align</p>
+        <p style="text-transform:uppercase;">Uppercase Text</p>
+    </section>
+
+    <!-- ২.৩-২.৪: সিলেক্টর -->
+    <section>
+        <h2>🎯 Selectors</h2>
+        <p class="highlight">Class Selector (.highlight)</p>
+        <p id="unique-heading">ID Selector (#unique-heading)</p>
+        <p data-type="special" style="background:#d6eaf8; padding:8px;">Attribute Selector</p>
+    </section>
+
+    <!-- ২.৫: বর্ডার ও মার্জিন -->
+    <section class="box-demo">
+        <h2>📦 Border & Margin</h2>
+        <p>Border: 3px solid blue, Border-radius: 10px</p>
+    </section>
+
+    <!-- ২.৬: বক্স মডেল -->
+    <section>
+        <h2>📦 Box Model</h2>
+        <div class="box-model-demo">📦 Content</div>
+        <p><strong>Content</strong> → <strong>Padding</strong> → <strong>Border</strong> → <strong>Margin</strong></p>
+    </section>
+
+    <!-- ২.৭: ডিসপ্লে -->
+    <section>
+        <h2>👁️ Display</h2>
+        <span class="inline-demo">Inline 1</span>
+        <span class="inline-demo">Inline 2</span>
+        <div class="inline-block-demo">Inline-Block</div>
+        <div class="inline-block-demo">Inline-Block</div>
+        <div class="block-demo">Block Element</div>
+    </section>
+
+    <!-- ২.৮: ব্যাকগ্রাউন্ড -->
+    <section>
+        <h2>🖼️ Background</h2>
+        <div class="bg-demo">
+            <strong>Background:</strong> Color + Image (right) + No-repeat
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- ======================================== -->
+    <!-- বোনাস: অডিও-ভিডিও (মডিউল ৪-এর আগে)     -->
+    <!-- ======================================== -->
+
+    <h2>🎬 Audio, Video & Iframe</h2>
+    <audio controls src="media/goat.mp3">Your browser does not support audio.</audio><br><br>
+    <video controls src="media/flower.mp4" width="300">Your browser does not support video.</video><br><br>
+    <iframe width="300" height="200" src="https://www.youtube.com/embed/qz0aGYrrlhU" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+
+    <hr>
+
+    <!-- ======================================== -->
+    <!-- নেভিগেশন (একাধিক পৃষ্ঠার জন্য)          -->
+    <!-- ======================================== -->
+
+    <h2>🧭 Navigation</h2>
+    <nav style="background:#2c3e50; padding:15px; border-radius:8px;">
+        <a href="first.html" style="color:white; margin-right:15px;">First Page</a>
+        <a href="second.html" style="color:white; margin-right:15px;">Second Page</a>
+        <a href="full.html" style="color:white; margin-right:15px;">Full Structure</a>
+        <a href="index.html" style="color:white;">Home</a>
+    </nav>
+
+    <hr>
+
+    <!-- ======================================== -->
+    <!-- ফুটার                                    -->
+    <!-- ======================================== -->
+
+    <footer style="text-align:center; margin-top:30px; padding:15px; background:#ecf0f1; border-radius:8px;">
+        <p>📘 All codes from Module 1-2-3 in one file | Programming Hero</p>
+        <p style="font-size:14px;">⚡ Practice daily | Commit to Git | 💡 Write code with understanding</p>
+    </footer>
+
+</div>
+<!-- container শেষ -->
+
+</body>
+</html>
